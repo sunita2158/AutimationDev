@@ -3,6 +3,8 @@ package com.CRM.Pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+import com.CRM.Utility.Utility;
+
 public class HomePage {
 	// encapsulation = private data + public method
 	private WebDriver driver;
@@ -26,6 +28,7 @@ public class HomePage {
 	}
 	
 	public String getstatusOfLink() {
+		Utility.getScreenShot(driver);
 		driver.findElement(link).click();
 		return driver.getCurrentUrl();
 	}

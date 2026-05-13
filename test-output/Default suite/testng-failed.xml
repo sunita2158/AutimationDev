@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.CRM.Testcases.LoginPageTestCase">
+      <class name="seleniumGrid.AmazonTest">
         <methods>
-          <include name="pagesetup"/>
-          <include name="validateLogin"/>
-          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="searchProduct"/>
+          <include name="crossBrowserTest"/>
         </methods>
-      </class> <!-- com.CRM.Testcases.LoginPageTestCase -->
+      </class> <!-- seleniumGrid.AmazonTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
